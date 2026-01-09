@@ -1,1 +1,2 @@
-Nombre: Dario Alejandro Sosa Pacheco 
+Name: Dario Alejandro Sosa Pacheco
+Age: 19 years
